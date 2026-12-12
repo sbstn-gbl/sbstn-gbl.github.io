@@ -4,30 +4,13 @@ title: Research
 ---
 
 
-### Working Papers
-
-<lit>
-<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335141">The Market Basket Transformer: A New Foundation Model for Retail</a><br>
-<me>Gabel S</me> and Ringel D (2026)
-</lit>
-
-<lit>
-<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335525">In-Store Coupons: A Large-Scale Field Experiment</a><br>
-<me>Gabel S</me>, Simester D, and Timoshenko A (2026)
-</lit>
-
-<lit>
-<a href="https://doi.org/10.31234/osf.io/syku6">Global Evidence on the Motives for Sustainable Behaviors</a><br>
-Wei S, Krefeld-Schwalb A, and <me>Gabel S</me> (2026)
-</lit>
-
-<lit>
-Retail Media: Hype, Reality, and Revenue Opportunities<br>
-Herhausen D, Benoit S, <me>Gabel S</me>, de Jong D, and Skiera B (2026)
-</lit>
-
-
 ### Featured Publications
+
+<lit>
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335141">The Market Basket Transformer: A Foundation Model Approach to Retail Analytics</a><br>
+<me>Gabel S</me> and Ringel D (2026)<br>
+<i>Journal of Marketing Research</i>&thinsp; (forthcoming)
+</lit>
 
 <lit>
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4955593">Experimental Evidence on Structural State Dependence in Demand</a><br>
@@ -65,7 +48,37 @@ Herhausen D, Benoit S, <me>Gabel S</me>, de Jong D, and Skiera B (2026)
 
 
 
+### Working Papers
+
+<lit>
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335525">Store-Entry Coupons: A Large-Scale Field Experiment</a><br>
+<me>Gabel S</me>, Simester D, and Timoshenko A (2026)
+</lit>
+
+<lit>
+The Competitive Effects of Loyalty Programs in Retail Markets<br>
+<me>Gabel S</me>, Molitor D, and Spann M (2026)<br>
+</lit>
+
+<lit>
+Neural Product Embeddings for New Product Sales Prediction<br>
+Kaiser M, Elsaesser F, and <me>Gabel S</me> (2026)<br>
+</lit>
+
+<lit>
+<a href="https://doi.org/10.31234/osf.io/syku6">Global Evidence on the Motives for Sustainable Behaviors</a><br>
+Wei S, Krefeld-Schwalb A, and <me>Gabel S</me> (2026)
+</lit>
+
+
+
 ### Other Publications
+
+<lit>
+Retail Media Beyond the Hype: A Framework for Value Creation<br>
+Herhausen D, <me>Gabel S</me>, Benoit S, Skiera B, and de Jong D (2026)<br>
+<i>Journal of Retailing</i>&thinsp; (forthcoming)
+</lit>
 
 <lit>
 <a href="https://arxiv.org/abs/2504.06791"></a>Beware of "Explanations" of AI<br>
@@ -75,8 +88,8 @@ Martens D, Shmueli G, Evgeniou T, Bauer K, Janiesch C, Feuerriegel S, <me>Gabel 
 
 <lit>
 <a href=" https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4878819">Personalization and Targeting: How to Experiment, Learn & Optimize</a><br>
-Lemmens A, Roos J, <me>Gabel S</me>, ... , and Netzer O (2025)<br>
-<i>International Journal of Research in Marketing</i>&thinsp; (forthcoming)
+Lemmens A, Roos J, <me>Gabel S</me>, ... , and Netzer O (2026)<br>
+<i>International Journal of Research in Marketing</i>&thinsp; 43(2):537–559.
 </lit>
 
 <lit>
@@ -84,7 +97,5 @@ Lemmens A, Roos J, <me>Gabel S</me>, ... , and Netzer O (2025)<br>
 <me>Gabel S</me> and Guhl D (2022)<br>
 <i>Journal of Retailing</i>&thinsp; 98(3):395–411
 </lit>
-
-
 
 
