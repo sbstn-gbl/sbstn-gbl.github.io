@@ -7,6 +7,12 @@ title: Research
 ### Featured Publications
 
 <lit>
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335525">Store-Entry Coupons: A Large-Scale Field Experiment</a><br>
+<me>Gabel S</me>, Simester D, and Timoshenko A (2026)<br>
+<i>Management Science</i>&thinsp; (forthcoming)
+</lit>
+
+<lit>
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335141">The Market Basket Transformer: A Foundation Model Approach to Retail Analytics</a><br>
 <me>Gabel S</me> and Ringel D (2026)<br>
 <i>Journal of Marketing Research</i>&thinsp; (forthcoming)
@@ -34,27 +40,21 @@ title: Research
 <a href="https://doi.org/10.1287/mnsc.2021.3969">Product Choice with Large Assortments: A Scalable Deep-Learning Model</a><br>
 <me>Gabel S</me> and Timoshenko A (2022)<br>
 <i>Management Science</i>&thinsp; 68(3):1808–1827<br>
-2022 Frank M. Bass Dissertation Paper Award, finalist<br>
-<a href="https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2021.3969">[Code]</a>
+&nbsp;&nbsp;&nbsp; 2022 Frank M. Bass Dissertation Paper Award, finalist<br>
+&nbsp;&nbsp;&nbsp; <a href="https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2021.3969">Code</a>
 </lit>
 
 <lit>
 <a href="https://doi.org/10.1177%2F0022243719833631">P2V-MAP: Mapping Market Structure for Large Assortments</a><br>
 <me>Gabel S</me>, Guhl D, and Klapper D (2019)<br>
 <i>Journal of Marketing Research</i>&thinsp; 56(4):557–580<br>
-2017 EMAC Best Paper Based on Doctoral Dissertation Award, finalist<br>
-<a href="http://www.product2vec.com">[Website]</a> &nbsp; <a href="https://github.com/sbstn-gbl/p2v-map">[Code]</a>
+&nbsp;&nbsp;&nbsp; 2017 EMAC Best Paper Based on Doctoral Dissertation Award, finalist<br>
+&nbsp;&nbsp;&nbsp; <a href="http://www.product2vec.com">Website</a>, <a href="https://github.com/sbstn-gbl/p2v-map">Code</a>
 </lit>
 
 
 
 ### Working Papers
-
-<lit>
-<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335525">Store-Entry Coupons: A Large-Scale Field Experiment</a><br>
-<me>Gabel S</me>, Simester D, and Timoshenko A (2026)
-</lit>
-
 <lit>
 The Competitive Effects of Loyalty Programs in Retail Markets<br>
 <me>Gabel S</me>, Molitor D, and Spann M (2026)<br>
