@@ -85,7 +85,7 @@ Herhausen D, <me>Gabel S</me>, Benoit S, Skiera B, and de Jong D (2026)<br>
 Martens D, Shmueli G, Evgeniou T, Bauer K, Janiesch C, Feuerriegel S, <me>Gabel S</me>, Goethals S, Greene T,<br>
 Klein N, Kraus M, Kühl N, Perlich C, Verbeke W, Zharova A, Zschech P, and Foster Provost (2026)<br>
 <i>Business & Information Systems Engineering</i>&thinsp; (forthcoming)<br>
-&nbsp;&nbsp;&nbsp; Result of discussions at 2025 Dagstuhl Seminar, Leibniz Center for Computer Science.<br>
+&nbsp;&nbsp;&nbsp; Result of discussions at 2025 Dagstuhl Seminar, Leibniz Center for Computer Science<br>
 </lit>
 
 <lit>
