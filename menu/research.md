@@ -82,14 +82,17 @@ Herhausen D, <me>Gabel S</me>, Benoit S, Skiera B, and de Jong D (2026)<br>
 
 <lit>
 <a href="https://arxiv.org/abs/2504.06791"></a>Beware of "Explanations" of AI<br>
-Martens D, Shmueli G, Evgeniou T, Bauer K, Janiesch C, Feuerriegel S, <me>Gabel S</me>, ..., and Provost F (2026)<br>
-<i>Business & Information Systems Engineering</i>&thinsp; (forthcoming)
+Martens D, Shmueli G, Evgeniou T, Bauer K, Janiesch C, Feuerriegel S, <me>Gabel S</me>, Goethals S, Greene T,<br>
+Klein N, Kraus M, Kühl N, Perlich C, Verbeke W, Zharova A, Zschech P, and Foster Provost (2026)<br>
+<i>Business & Information Systems Engineering</i>&thinsp; (forthcoming)<br>
+&nbsp;&nbsp;&nbsp; Result of discussions at 2025 Dagstuhl Seminar, Leibniz Center for Computer Science.<br>
 </lit>
 
 <lit>
 <a href=" https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4878819">Personalization and Targeting: How to Experiment, Learn & Optimize</a><br>
-Lemmens A, Roos J, <me>Gabel S</me>, ... , and Netzer O (2026)<br>
-<i>International Journal of Research in Marketing</i>&thinsp; 43(2):537–559.
+Lemmens A, Roos J, <me>Gabel S</me>, Ascarza E, Bruno H, Gordon B, Israeli A, McDonnell Feit E, Mela C,<br> Netzer O (2026)<br>
+<i>International Journal of Research in Marketing</i>&thinsp; 43(2):537–559.<br>
+&nbsp;&nbsp;&nbsp; Result of discussions at the 12th Triennial Invitational Choice Symposium, 2023, INSEAD <br>
 </lit>
 
 <lit>
