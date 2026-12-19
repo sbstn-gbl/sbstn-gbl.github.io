@@ -120,3 +120,4 @@ me { font-weight: 700; color: var(--ink); }
 @media (prefers-reduced-motion: reduce) { .tile__img { transition: none; } }
 .page-body h2 + h3 { margin-top: 8px; }
 .page-body > :first-child { margin-top: 0; }
+.credit { margin-top: 32px; font-size: 13px; color: var(--slate); }

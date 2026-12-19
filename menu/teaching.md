@@ -39,3 +39,5 @@ learning problems. It also equips students with the necessary tools to implement
 learning pipelines efficiently.
 </list>
 
+
+<p class="credit">Home page photo: <a href="https://commons.wikimedia.org/wiki/File:Rotterdam_School_of_Management_Erasmus_University_Campus_spring.jpg">Rotterdam School of Management Erasmus University Campus spring</a> by RSM Erasmus, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped and toned.</p>
