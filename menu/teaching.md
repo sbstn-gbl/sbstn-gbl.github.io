@@ -7,7 +7,7 @@ I teach marketing strategy, analytics and AI at the Rotterdam School of Manageme
 
 <div class="course">
   <h3>Advanced Marketing Strategy Through Artificial Intelligence and Analytics</h3>
-  <p class="course__meta">MBA elective · 2025–</p>
+  <p class="course__meta">MBA elective · 2025–now</p>
   <p>How AI and analytics can sharpen marketing strategy, and when they are not the right tool. Four business cases connect deep learning, large language models and generative AI to real marketing decisions.</p>
 </div>
 
@@ -19,7 +19,7 @@ I teach marketing strategy, analytics and AI at the Rotterdam School of Manageme
 
 <div class="course">
   <h3>Marketing Strategy in the Age of AI</h3>
-  <p class="course__meta">MSc (IM/CEMS) · 2023–</p>
+  <p class="course__meta">MSc (IM/CEMS) · 2023–now</p>
   <p>A systematic, analytical approach to marketing decision-making, from targeting to personalization. Hands-on applications show the value of quantitative methods, even for students with little or no coding background.</p>
 </div>
 

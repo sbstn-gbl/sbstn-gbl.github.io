@@ -42,7 +42,7 @@ title: Industry
   <li class="pub">
     <span class="pub__year">2020–2021</span>
     <div class="pub__body">
-      <span class="pub__title">Founder &amp; Chief Product Officer</span> <span class="role__org">· Segment of One</span>
+      <span class="pub__title">Founder &amp; Chief Product Officer</span> <span class="role__org">· Five01</span>
       <p class="role__desc">We built retail media platforms for retailers and retail solution providers.</p>
       <p class="pub__meta">Acquired by Schwarz Group</p>
     </div>

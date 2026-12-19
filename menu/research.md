@@ -81,17 +81,17 @@ Schrage R, Kenning P, Guhl D, and <me>Gabel S</me> (2020)<br>
 <li><lit>
 <span class="lit-title">The Competitive Effects of Loyalty Programs in Retail Markets</span><br>
 <me>Gabel S</me>, Molitor D, and Spann M (2026)<br>
-Major revision
+Major revision, <i>Marketing Science</i>
 </lit></li>
 <li><lit>
 <span class="lit-title">Neural Product Embeddings for New Product Sales Prediction</span><br>
 Kaiser M, Elsaesser F, and <me>Gabel S</me> (2026)<br>
-Major revision
+Major revision, <i>Production and Operations Management</i>
 </lit></li>
 <li><lit>
 <a href="https://doi.org/10.31234/osf.io/syku6">Global Evidence on the Motives for Sustainable Behaviors</a><br>
 Wei S, Krefeld-Schwalb A, and <me>Gabel S</me> (2026)<br>
-Major revision
+Major revision, <i>Journal of Consumer Research</i>
 </lit></li>
 
 <li><lit>
