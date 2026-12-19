@@ -1,11 +1,25 @@
 ---
 layout: page
 title: Teaching
-lead: "Courses I teach at the Rotterdam School of Management."
 ---
 
+I teach marketing strategy, analytics and AI at the Rotterdam School of Management, from bachelor's to MBA level. My courses combine rigorous quantitative methods with real business cases, many drawn from my own experience founding and scaling AI startups and working with retailers and retail media networks. The aim is for students to understand when data and AI can improve marketing decisions, how to use them well, and when they are not the right tool.
 
-### Marketing Strategy in the Age of AI, MSc (2023, 2024)
+
+### MBA --- Advanced Marketing Strategy Through Artificial Intelligence and Analytics (2025, 2026)
+<list>
+Business leaders, consultants and entrepreneurs face marketing problems every day: who
+their main competitors are, which customers to target, and how to respond to changing
+customer needs. This elective shows the benefits of a systematic, analytical approach to
+marketing decision-making and introduces cutting-edge techniques such as deep learning,
+large language models and generative AI, without assuming prior expertise in machine
+learning. Beyond the opportunities, we examine what limits the success of AI in practice,
+from misalignment with business objectives to algorithmic bias and privacy concerns. Four
+business cases (Buckley's, The Gap, McDonald's and Sephora) show when AI in marketing
+works, how to implement it effectively, and when it is not the right tool.
+</list>
+
+### MSc --- Marketing Strategy in the Age of AI (2023, 2024, 2025, 2026)
 <list>
 Successful managers need to understand how big data and marketing analytics can inform
 marketing strategy and marketing tactics. The objective of this course is to showcase the
@@ -17,7 +31,7 @@ this course, students will be able to solve marketing analytics problems in a sc
 and process-driven manner.
 </list>
 
-### Learning from Big Data, BSc (2021, 2022, 2023)
+### BSc --- Learning from Big Data (2021, 2022, 2023)
 <list>
 Every day, millions of consumers voice their opinions in product-review websites, blogs,
 and chat rooms. At the same time, retailers collect rich data sets that contain valuable
@@ -30,7 +44,7 @@ needed tools and conceptual frameworks needed to identify and exploit the opport
 that big data sources create.
 </list>
 
-### Machine Learning in Marketing: Theory and Applications, MSc (2020)
+### MSc --- Machine Learning in Marketing: Theory and Applications (2020)
 <list>
 The course teaches students to solve real-world marketing problems using modern
 quantitative methods. It first reviews theoretical foundations in marketing, statistics,
