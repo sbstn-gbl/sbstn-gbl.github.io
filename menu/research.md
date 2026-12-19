@@ -62,6 +62,11 @@ Klein N, Kraus M, Kühl N, Perlich C, Verbeke W, Zharova A, Zschech P, and Provo
 <i>Journal of Retailing</i>&thinsp; 98(3):395–411
 </lit></li>
 <li><lit>
+<span class="lit-title">Price Personalization Technology in Retail Stores: Examining the Role of Users' Trust</span><br>
+Schrage R, Kenning P, Guhl D, and <me>Gabel S</me> (2020)<br>
+<i>Proceedings of the 41st International Conference on Information Systems (ICIS)</i>
+</lit></li>
+<li><lit>
 <a href="https://doi.org/10.1177%2F0022243719833631">P2V-MAP: Mapping Market Structure for Large Assortments</a><br>
 <me>Gabel S</me>, Guhl D, and Klapper D (2019)<br>
 <i>Journal of Marketing Research</i>&thinsp; 56(4):557–580<br>
@@ -84,5 +89,11 @@ Kaiser M, Elsaesser F, and <me>Gabel S</me> (2026)<br>
 <li><lit>
 <a href="https://doi.org/10.31234/osf.io/syku6">Global Evidence on the Motives for Sustainable Behaviors</a><br>
 Wei S, Krefeld-Schwalb A, and <me>Gabel S</me> (2026)
+</lit></li>
+<li><lit>
+<span class="lit-title">The XAI Reporting Card: Consensus Questions for Justifying, Documenting, and Reporting the Use of Explainable AI</span><br>
+Kühl N, <me>Gabel S</me>, Klein N, Kraus M, Zharova A, Zschech P, Bauer K, Bjarnadóttir MV, Greene T, Janiesch C, Persson J,<br>
+Provost FJ, Shmueli G, Speckmann P, Sun W, Verbeke W, and Feuerriegel S (2026)<br>
+Under review at <i>ACM FAccT Conference 2027</i>
 </lit></li>
 </ol>
