@@ -23,7 +23,7 @@ title: Research
 </lit></li>
 <li><lit>
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4878819">Personalization and Targeting: How to Experiment, Learn & Optimize</a><br>
-Lemmens A, Roos J, <me>Gabel S</me>, Ascarza E, Bruno H, Gordon B, Israeli A, McDonnell Feit E, Mela C,<br> Netzer O (2026)<br>
+Lemmens A, Roos J, <me>Gabel S</me>, Ascarza E, Bruno H, Gordon B, Israeli A, McDonnell Feit E, Mela C, Netzer O (2026)<br>
 <i>International Journal of Research in Marketing</i>&thinsp; 43(2):537–559.<br>
 &nbsp;&nbsp;&nbsp; Result of discussions at the 12th Triennial Invitational Choice Symposium, 2023, INSEAD <br>
 </lit></li>
@@ -34,7 +34,7 @@ Herhausen D, <me>Gabel S</me>, Benoit S, Skiera B, and de Jong D (2026)<br>
 </lit></li>
 <li><lit>
 <a href="https://arxiv.org/abs/2504.06791">Beware of "Explanations" of AI</a><br>
-Martens D, Shmueli G, Evgeniou T, Bauer K, Janiesch C, Feuerriegel S, <me>Gabel S</me>, Goethals S, Greene T,<br>
+Martens D, Shmueli G, Evgeniou T, Bauer K, Janiesch C, Feuerriegel S, <me>Gabel S</me>, Goethals S, Greene T,
 Klein N, Kraus M, Kühl N, Perlich C, Verbeke W, Zharova A, Zschech P, and Provost F (2026)<br>
 <i>Business & Information Systems Engineering</i>&thinsp; (forthcoming)<br>
 &nbsp;&nbsp;&nbsp; Result of discussions at 2025 Dagstuhl Seminar, Leibniz Center for Computer Science<br>
@@ -81,19 +81,23 @@ Schrage R, Kenning P, Guhl D, and <me>Gabel S</me> (2020)<br>
 <li><lit>
 <span class="lit-title">The Competitive Effects of Loyalty Programs in Retail Markets</span><br>
 <me>Gabel S</me>, Molitor D, and Spann M (2026)<br>
+Major revision
 </lit></li>
 <li><lit>
 <span class="lit-title">Neural Product Embeddings for New Product Sales Prediction</span><br>
 Kaiser M, Elsaesser F, and <me>Gabel S</me> (2026)<br>
+Major revision
 </lit></li>
 <li><lit>
 <a href="https://doi.org/10.31234/osf.io/syku6">Global Evidence on the Motives for Sustainable Behaviors</a><br>
-Wei S, Krefeld-Schwalb A, and <me>Gabel S</me> (2026)
+Wei S, Krefeld-Schwalb A, and <me>Gabel S</me> (2026)<br>
+Major revision
 </lit></li>
+
 <li><lit>
 <span class="lit-title">The XAI Reporting Card: Consensus Questions for Justifying, Documenting, and Reporting the Use of Explainable AI</span><br>
-Kühl N, <me>Gabel S</me>, Klein N, Kraus M, Zharova A, Zschech P, Bauer K, Bjarnadóttir MV, Greene T, Janiesch C, Persson J,<br>
+Kühl N, <me>Gabel S</me>, Klein N, Kraus M, Zharova A, Zschech P, Bauer K, Bjarnadóttir MV, Greene T, Janiesch C, Persson J,
 Provost FJ, Shmueli G, Speckmann P, Sun W, Verbeke W, and Feuerriegel S (2026)<br>
-Under review at <i>ACM FAccT Conference 2027</i>
+Under review
 </lit></li>
 </ol>
