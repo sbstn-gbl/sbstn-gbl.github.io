@@ -10,7 +10,7 @@ title: Industry
     <span class="pub__year">2026–now</span>
     <div class="pub__body">
       <span class="pub__title">EVP AI &amp; Retail Media Strategy</span> <span class="role__org">· Verve Group</span>
-      <p class="role__desc">I shape how Verve Group uses AI across its retail media strategy and products.</p>
+      <p class="role__desc">I shape how Verve uses AI across its retail media strategy and products.</p>
     </div>
   </li>
   <li class="pub">
@@ -52,7 +52,7 @@ title: Industry
     <div class="pub__body">
       <span class="pub__title">Co-founder &amp; Chief AI Officer</span> <span class="role__org">· SO1</span>
       <p class="role__desc">We used deep learning to help retailers and their partners raise revenue, return on ad spend and conversion rates.</p>
-      <p class="pub__meta">Acquired by Wirecard AG · Clients included Rewe Group, Edeka Group and Catalina Marketing</p>
+      <p class="pub__meta">Acquired by Wirecard AG<br>Clients included Rewe Group, Edeka Group and Catalina Marketing</p>
     </div>
   </li>
   <li class="pub">
@@ -60,7 +60,7 @@ title: Industry
     <div class="pub__body">
       <span class="pub__title">Co-founder &amp; Chief AI Officer</span> <span class="role__org">· brand.cision</span>
       <p class="role__desc">My first startup turned discrete choice models into marketing mix optimization for consumer goods brands.</p>
-      <p class="pub__meta">Acquired by Analyx, now part of Analytic Partners · Clients included Henkel, Lindt, Bahlsen, Hexal and FrieslandCampina</p>
+      <p class="pub__meta">Acquired by Analyx, now part of Analytic Partners<br>Clients included Henkel, Lindt, Bahlsen, Hexal and FrieslandCampina</p>
     </div>
   </li>
 </ol>
