@@ -7,8 +7,8 @@ layout: default
     <h1 class="hero__name">Sebastian Gabel</h1>
     {{ content }}
     <div class="hero__actions">
-      <a class="btn btn--solid" href="{{ site.data.settings.cv_pdf | relative_url }}" target="_blank" rel="noopener">Open CV</a>
-      <a class="btn btn--outline" href="{{ site.data.settings.social[0].link }}">Google Scholar</a>
+      <a class="btn btn--solid" href="{{ site.data.settings.cv_pdf | relative_url }}" target="_blank" rel="noopener">CV</a>
+      <a class="btn btn--outline" href="{{ site.data.settings.social[0].link }}" target="_blank" rel="noopener">Google Scholar</a>
     </div>
     <nav class="hero__links" aria-label="Profiles">
       {% for item in site.data.settings.social offset:1 %}<a href="{{ item.link }}">{{ item.name }}</a>{% endfor %}
