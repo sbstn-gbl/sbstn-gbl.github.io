@@ -1,0 +1,5 @@
+.DS_Store
+# Full-size originals; web-sized copies are committed instead
+assets/img/portrait-new.jpeg
+assets/img/tiles/*.jpeg
+assets/img/cycling/*.png

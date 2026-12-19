@@ -48,8 +48,8 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 .hero__links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; }
 .hero__links a { color: var(--slate); text-decoration: none; padding: 4px 0; }
 .hero__links a:hover { color: var(--accent); text-decoration: underline; }
-.hero__photo { flex: 1 1 280px; max-width: 420px; }
-.hero__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; }
+.hero__photo { flex: 1 1 320px; max-width: 460px; }
+.hero__photo img { width: 100%; height: auto; }
 
 /* Selected research */
 .band { background: #fff; }
@@ -112,7 +112,7 @@ me { font-weight: 700; color: var(--ink); }
 @media (max-width: 640px) {
   .wrap { padding-left: 20px; padding-right: 20px; }
   .hero { padding-top: 28px; padding-bottom: 16px; gap: 24px; }
-  .hero__photo { order: -1; max-width: 220px; }
+  .hero__photo { order: -1; max-width: 100%; }
   .pub__year { flex-basis: 100%; padding-top: 0; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .site-nav { gap: 4px 16px; font-size: 14px; }

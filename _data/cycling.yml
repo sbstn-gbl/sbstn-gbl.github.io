@@ -1,4 +1,26 @@
-# Cycling gallery. Put photos in assets/img/cycling/ and list them here, e.g.
-# photos:
-# - {file: 'stelvio.jpg', caption: 'Passo dello Stelvio'}
-photos: []
+# Cycling gallery. Web-sized photos live in assets/img/cycling/web/.
+# Reorder, remove or re-caption entries here.
+photos:
+- {file: 'galibier.jpg', caption: 'Col du Galibier'}
+- {file: 'iseran.jpg', caption: "Col de l'Iseran"}
+- {file: 'finestre.jpg', caption: 'Colle delle Finestre'}
+- {file: 'nivolet.jpg', caption: 'Colle del Nivolet'}
+- {file: 'tre-cime.jpg', caption: 'Tre Cime di Lavaredo'}
+- {file: 'tre-cime2.jpg', caption: 'Tre Cime di Lavaredo'}
+- {file: 'sella.jpg', caption: 'Passo Sella'}
+- {file: 'sella2.jpg', caption: 'Passo Sella'}
+- {file: 'falzarego.jpg', caption: 'Passo Falzarego'}
+- {file: 'fedaia.jpg', caption: 'Passo Fedaia'}
+- {file: 'mortirolo.jpg', caption: 'Passo del Mortirolo'}
+- {file: 'mortirolo2.jpg', caption: 'Passo del Mortirolo'}
+- {file: 'naret.jpg', caption: 'Passo del Naret'}
+- {file: 'grossglockner.jpg', caption: 'Grossglockner'}
+- {file: 'edelweissspitze.jpg', caption: 'Edelweissspitze'}
+- {file: 'silvretta.jpg', caption: 'Silvretta'}
+- {file: 'grimsel.jpg', caption: 'Grimselpass'}
+- {file: 'grosse-scheidegg.jpg', caption: 'Grosse Scheidegg'}
+- {file: 'petit-st-bernard.jpg', caption: 'Col du Petit-Saint-Bernard'}
+- {file: 'roselend.jpg', caption: 'Cormet de Roselend'}
+- {file: 'joly.jpg', caption: 'Col du Joly'}
+- {file: 'plan-du-lac.jpg', caption: 'Plan du Lac'}
+- {file: 'boucheron.jpg', caption: 'Boucheron'}
