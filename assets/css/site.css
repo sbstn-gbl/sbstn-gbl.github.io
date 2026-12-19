@@ -59,7 +59,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 
 /* Selected research */
 .band { background: #fff; }
-.band > .wrap { padding-top: 48px; padding-bottom: 48px; }
+.band > .wrap { padding-top: 48px; padding-bottom: 20px; }
 .section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
 .section-head h2 { margin: 0; font-size: 20px; font-weight: 700; }
 .section-head a { font-size: 14px; font-weight: 600; }
