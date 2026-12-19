@@ -70,7 +70,9 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 .pub__title:hover { text-decoration: underline; }
 .role__org { font-size: 17px; color: var(--text-2); }
 .roles { margin-bottom: 32px; }
-.page-body .pub__meta { margin: 2px 0 0; }
+.page-body .pub__meta { margin: 2px 0 0; color: var(--slate); }
+.page-body .role__desc { margin: 2px 0 0; font-size: 16px; color: var(--text-2); }
+.roles .pub { padding: 10px 0; }
 .pub__meta { margin: 2px 0 0; font-size: 14px; color: var(--text-2); }
 
 /* Section tiles */
