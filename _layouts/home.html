@@ -3,8 +3,9 @@ layout: default
 ---
 {% assign home = site.data.home %}
 <section class="hero wrap">
+  <h1 class="hero__name">Sebastian Gabel</h1>
+  <div class="hero__row">
   <div class="hero__text">
-    <h1 class="hero__name">Sebastian Gabel</h1>
     {{ content }}
     <div class="hero__actions">
       <a class="btn btn--solid" href="{{ site.data.settings.cv_pdf | relative_url }}" target="_blank" rel="noopener">CV</a>
@@ -15,7 +16,8 @@ layout: default
     </div>
   </div>
   <div class="hero__photo">
-    <img src="{{ '/assets/img/portrait.jpg' | relative_url }}" width="900" height="781" alt="Sebastian Gabel cycling in the Alps">
+    <img src="{{ '/assets/img/portrait.jpg' | relative_url }}" width="900" height="626" alt="Sebastian Gabel cycling in the Alps">
+  </div>
   </div>
 </section>
 
