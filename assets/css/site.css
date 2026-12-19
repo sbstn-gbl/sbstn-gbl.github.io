@@ -38,8 +38,8 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 .hero__text { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
 .hero__text p { margin: 0; }
 .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--slate); }
-.hero__name { margin: 0; font-size: clamp(44px, 7vw, 72px); line-height: 1; font-weight: 700; letter-spacing: -1.5px; }
-.hero__role { font-size: clamp(19px, 2.2vw, 22px); line-height: 1.45; font-weight: 400; max-width: 640px; }
+.hero__name { margin: 0; font-size: clamp(36px, 5vw, 52px); line-height: 1.05; font-weight: 700; letter-spacing: -0.75px; }
+.hero__role { font-size: 19px; line-height: 1.5; font-weight: 500; max-width: 640px; }
 .hero__bio { font-size: 17px; line-height: 1.6; color: var(--text-2); max-width: 620px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; font-weight: 600; font-size: 15px; text-decoration: none; }
