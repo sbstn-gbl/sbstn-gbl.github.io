@@ -1,7 +1,14 @@
-<header class="masthead">
-  <h3 class="masthead-title">
-    <a href="{{ site.github.url }}/">{{ site.title }}</a>
-    <small class="masthead-subtitle">{{ site.description }}</small>
-    {% include menu.html %}
-  </h3>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Sebastian Gabel, home">
+      <span class="brand__mark" aria-hidden="true">SG</span>
+      <span class="brand__name">Sebastian<br>Gabel</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      {% for item in site.data.settings.menu %}
+        {% assign href = '/' | append: item.path | append: '/' | append: item.url %}
+        <a href="{{ href | relative_url }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ item.name }}</a>
+      {% endfor %}
+    </nav>
+  </div>
 </header>

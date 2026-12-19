@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Honors/Funding
+title: Honors & Grants
+lead: "Awards, prizes and research funding, newest first."
 ---
 
 
-### Honors
+## Honors
 <list>2024 ERIM Award for Outstanding Performance by a Young Researcher</list>
 <list>2023 EMAC–Sheth Foundation Sustainability Research Competition, honorable mention</list>
 <list>2022 Frank M. Bass Dissertation Paper Award, finalist</list>
@@ -16,7 +17,7 @@ title: Honors/Funding
 <list>Scholarship <i>Unitech International</i> (2007-2008)</list>
 <list>Scholarship <i>Stiftung der Deutschen Wirtschaft</i> (2006-2010)</list>
 
-### Funding
+## Funding
 
 <list>Starter Grant, 40,000 euros (2025)</list>
 <list>Convergence Resilient Delta Initiative, Seed Grant, 325,000 euros (2024)</list>

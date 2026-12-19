@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Industry
+lead: "Ventures I co-founded to bring machine learning into retail marketing."
 ---
 
 

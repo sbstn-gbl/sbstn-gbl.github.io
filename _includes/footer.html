@@ -1,4 +1,12 @@
-<footer class="footer">
-  {% include social-icons.html %}
-  <div class="post-date"><a href="{{ site.github.url }}/index.html">{{ site.title }} &#8287; | &#8287; 2019–2026 </a></div>
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__id">
+      <span class="brand__mark" aria-hidden="true">SG</span>
+      <span>Rotterdam School of Management<br>Erasmus University, Rotterdam</span>
+    </div>
+    <nav class="site-footer__links" aria-label="Profiles">
+      {% for item in site.data.settings.social %}<a href="{{ item.link }}">{{ item.name }}</a>{% endfor %}
+    </nav>
+    <p class="site-footer__copy">© {{ site.time | date: '%Y' }} Sebastian Gabel</p>
+  </div>
 </footer>

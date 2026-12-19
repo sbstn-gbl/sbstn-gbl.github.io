@@ -1,0 +1,39 @@
+# Content for the home page. Edit here; the layout is in _layouts/home.html.
+
+tagline: 'Quantitative marketing · Machine learning · Retail'
+
+selected_research:
+- title: 'The Market Basket Transformer: A Foundation Model Approach to Retail Analytics'
+  link: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335141'
+  authors: 'Gabel and Ringel'
+  outlet: 'Journal of Marketing Research'
+  year: 'Forthcoming'
+- title: 'Store-Entry Coupons: A Large-Scale Field Experiment'
+  link: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335525'
+  authors: 'Gabel, Simester and Timoshenko'
+  outlet: 'Management Science'
+  year: 'Forthcoming'
+- title: 'Experimental Evidence on Structural State Dependence in Demand'
+  link: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4955593'
+  authors: 'Gabel, Guhl, Hitsch and Kook'
+  outlet: 'Marketing Science'
+  year: 'Forthcoming'
+- title: 'How Retailers Became Ad Platforms'
+  link: 'https://hbr.org/2024/06/how-retailers-became-ad-platforms'
+  authors: 'Gabel, Simester and Timoshenko'
+  outlet: 'Harvard Business Review'
+  year: '2024'
+- title: 'Product Choice with Large Assortments: A Scalable Deep-Learning Model'
+  link: 'https://doi.org/10.1287/mnsc.2021.3969'
+  authors: 'Gabel and Timoshenko'
+  outlet: 'Management Science'
+  year: '2022'
+  note: 'Frank M. Bass Dissertation Paper Award finalist'
+
+# icon: research | industry | honors | education | cv ; tone: dark | slate | light
+tiles:
+- {label: 'Research', text: 'Publications, working papers, code', url: '/menu/research.html', icon: 'research', tone: 'dark'}
+- {label: 'Industry', text: 'Three ventures founded, three exits', url: '/menu/industry.html', icon: 'industry', tone: 'slate'}
+- {label: 'Honors & Grants', text: 'Awards, NWO VENI and other funding', url: '/menu/funding.html', icon: 'honors', tone: 'light'}
+- {label: 'Education & Teaching', text: 'Degrees and courses taught', url: '/menu/education.html', icon: 'education', tone: 'dark'}
+- {label: 'CV', text: 'Full CV as PDF', url: '/menu/cv.html', icon: 'cv', tone: 'slate'}

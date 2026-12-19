@@ -1,36 +1,53 @@
 ---
 layout: default
-title: Home
 ---
-
-{% for post in paginator.posts %}
-<div class="posts">
-  <h1>
-    <a href="{{ site.github.url }}{{ post.url }}">{{ post.title }}</a>
-  </h1>
-  {% if post.image %}
-  <div class="thumbnail-container">
-    <a href="{{ site.github.url }}{{ post.url }}"><img src="{{ site.github.url }}/assets/img/{{ post.image }}"></a>
+{% assign home = site.data.home %}
+<section class="hero wrap">
+  <div class="hero__text">
+    <p class="eyebrow">{{ home.tagline }}</p>
+    <h1 class="hero__name">Sebastian Gabel</h1>
+    {{ content }}
+    <div class="hero__actions">
+      <a class="btn btn--solid" href="{{ site.data.settings.cv_pdf | relative_url }}">Download CV</a>
+      <a class="btn btn--outline" href="{{ site.data.settings.social[0].link }}">Google Scholar</a>
+    </div>
+    <nav class="hero__links" aria-label="Profiles">
+      {% for item in site.data.settings.social offset:1 %}<a href="{{ item.link }}">{{ item.name }}</a>{% endfor %}
+    </nav>
   </div>
-  {% endif %}
-  <p>
-    {{ post.content | strip_html | truncate: 350 }} <a href="{{ site.github.url }}{{ post.url }}">Read more</a>
-    <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> {{ post.date | date_to_string }} - <i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</span>
-  </p>
-</div>
-{% endfor %}
+  <div class="hero__photo">
+    <img src="{{ '/assets/img/portrait-bw.jpg' | relative_url }}" width="800" height="855" alt="Portrait of Sebastian Gabel">
+  </div>
+</section>
 
-<!-- Pagination links -->
-<div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-button pagination-active next" href="{{ site.github.url }}{{ paginator.next_page_path }}">{{ site.data.settings.pagination.previous_page }}</a>
-  {% else %}
-    <span class="pagination-button">{{ site.data.settings.pagination.previous_page }}</span>
-  {% endif %}
+<section class="band" aria-labelledby="selected-research">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="selected-research">Selected research</h2>
+      <a href="{{ '/menu/research.html' | relative_url }}">All publications and working papers →</a>
+    </div>
+    <ol class="pubs">
+      {% for p in home.selected_research %}
+      <li class="pub">
+        <span class="pub__year">{{ p.year }}</span>
+        <div class="pub__body">
+          <a class="pub__title" href="{{ p.link }}">{{ p.title }}</a>
+          <p class="pub__meta">{{ p.authors }} · <i>{{ p.outlet }}</i>{% if p.note %} · {{ p.note }}{% endif %}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
 
-  {% if paginator.previous_page %}
-    <a class="pagination-button pagination-active" href="{{ site.baseurl }}{{ paginator.previous_page_path }}">{{ site.data.settings.pagination.next_page }}</a>
-  {% else %}
-    <span class="pagination-button">{{ site.data.settings.pagination.next_page }}</span>
-  {% endif %}
-</div>
+<section class="wrap sections" aria-labelledby="more">
+  <h2 id="more">More about my work</h2>
+  <div class="tiles">
+    {% for t in home.tiles %}
+    <a class="tile tile--{{ t.tone }}" href="{{ t.url | relative_url }}">
+      {% include icons/{{ t.icon }}.svg %}
+      <span class="tile__text"><span class="tile__label">{{ t.label }}</span><span class="tile__sub">{{ t.text }}</span></span>
+    </a>
+    {% endfor %}
+  </div>
+</section>

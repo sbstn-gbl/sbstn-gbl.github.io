@@ -1,10 +1,11 @@
 ---
 layout: page
 title: Research
+lead: "Quantitative marketing, machine learning and econometrics, with a focus on large-scale retailing."
 ---
 
 
-### Featured Publications
+## Featured Publications
 
 <lit>
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335525">Store-Entry Coupons: A Large-Scale Field Experiment</a><br>
@@ -54,7 +55,7 @@ title: Research
 
 
 
-### Working Papers
+## Working Papers
 <lit>
 The Competitive Effects of Loyalty Programs in Retail Markets<br>
 <me>Gabel S</me>, Molitor D, and Spann M (2026)<br>
@@ -72,7 +73,7 @@ Wei S, Krefeld-Schwalb A, and <me>Gabel S</me> (2026)
 
 
 
-### Other Publications
+## Other Publications
 
 <lit>
 Retail Media Beyond the Hype: A Framework for Value Creation<br>
