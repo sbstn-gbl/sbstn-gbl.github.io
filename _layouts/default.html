@@ -3,7 +3,7 @@
 {% include head.html %}
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  {% include header.html %}
+  {% unless page.layout == "home" %}{% include header.html %}{% endunless %}
   <main id="main">
     {{ content }}
   </main>
