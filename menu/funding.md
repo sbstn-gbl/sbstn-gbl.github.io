@@ -6,6 +6,7 @@ lead: "Awards, prizes and research funding, newest first."
 
 
 ## Honors
+<list>2027 Becker Friedman Institute Scholar, University of Chicago</list>
 <list>2024 ERIM Award for Outstanding Performance by a Young Researcher</list>
 <list>2023 EMAC–Sheth Foundation Sustainability Research Competition, honorable mention</list>
 <list>2022 Frank M. Bass Dissertation Paper Award, finalist</list>
