@@ -20,9 +20,11 @@ lead: "Awards, prizes and research funding, newest first."
 
 ## Funding
 
+<list>NWO-Small Compute Grant, Dutch Research Council (NWO), 8,000 euros (2026)</list>
 <list>Starter Grant, 40,000 euros (2025)</list>
 <list>Convergence Resilient Delta Initiative, Seed Grant, 325,000 euros (2024)</list>
 <list>NWO Open Competition Domain Science XL, 2,500,000 euros, consortium member (2024)</list>
+<list>NWO-Small Compute Grant, Dutch Research Council (NWO), 8,000 euros (2024)</list>
 <list>Erasmus Trustfonds grant, 42,500 euros (2024)</list>
 <list>Google, Cloud Services, 5,000 euros (2024)</list>
 <list>NWO VENI grant, Dutch Research Council (NWO), 280,000 euros (2023)</list>

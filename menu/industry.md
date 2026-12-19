@@ -42,7 +42,7 @@ title: Industry
   <li class="pub">
     <span class="pub__year">2020–2021</span>
     <div class="pub__body">
-      <span class="pub__title">Co-founder &amp; Chief Product Officer</span> <span class="role__org">· Segment of One</span>
+      <span class="pub__title">Founder &amp; Chief Product Officer</span> <span class="role__org">· Segment of One</span>
       <p class="role__desc">We built retail media platforms for retailers and retail solution providers.</p>
       <p class="pub__meta">Acquired by Schwarz Group</p>
     </div>
@@ -50,7 +50,7 @@ title: Industry
   <li class="pub">
     <span class="pub__year">2012–2020</span>
     <div class="pub__body">
-      <span class="pub__title">Co-founder &amp; Chief AI Officer</span> <span class="role__org">· SO1</span>
+      <span class="pub__title">Founder &amp; Chief AI Officer</span> <span class="role__org">· SO1</span>
       <p class="role__desc">We used deep learning to help retailers and their partners raise revenue, return on ad spend and conversion rates.</p>
       <p class="pub__meta">Acquired by Wirecard AG<br>Clients included Rewe Group, Edeka Group and Catalina Marketing</p>
     </div>
@@ -58,7 +58,7 @@ title: Industry
   <li class="pub">
     <span class="pub__year">2010–2012</span>
     <div class="pub__body">
-      <span class="pub__title">Co-founder &amp; Chief AI Officer</span> <span class="role__org">· brand.cision</span>
+      <span class="pub__title">Founder &amp; Chief AI Officer</span> <span class="role__org">· brand.cision</span>
       <p class="role__desc">My first startup turned discrete choice models into marketing mix optimization for consumer goods brands.</p>
       <p class="pub__meta">Acquired by Analyx, now part of Analytic Partners<br>Clients included Henkel, Lindt, Bahlsen, Hexal and FrieslandCampina</p>
     </div>
