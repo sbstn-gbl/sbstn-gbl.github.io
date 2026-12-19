@@ -45,7 +45,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; font-weight: 600; font-size: 15px; text-decoration: none; }
 .btn--solid { background: var(--ink); color: #fff; }
 .btn--solid:hover { background: var(--accent); color: #fff; }
-.btn--outline { border: 1.5px solid var(--ink); }
+.btn--outline { border: 1px solid var(--ink); }
 .hero__links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; }
 .hero__links a { color: var(--slate); text-decoration: none; padding: 4px 0; }
 .hero__links a:hover { color: var(--accent); text-decoration: underline; }
