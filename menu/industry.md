@@ -5,45 +5,55 @@ title: Industry
 
 ## Roles
 
-### Verve Group SE
-<list>
-EVP AI &amp; Retail Media Strategy, 2026 – present.<br>
-Scientific Advisor, 2025.
-</list>
-
-### GAIA AG
-<list>
-Advisory Board Member, 2026 – present.
-</list>
-
-### Schwarz Group
-<list>
-Scientific Advisor, Schwarz Media Platform, 2022 – 2025.
-</list>
+<ol class="pubs roles">
+  <li class="pub">
+    <span class="pub__year">2026–now</span>
+    <div class="pub__body">
+      <span class="pub__title">EVP AI &amp; Retail Media Strategy</span> <span class="role__org">· Verve Group</span>
+    </div>
+  </li>
+  <li class="pub">
+    <span class="pub__year">2026–now</span>
+    <div class="pub__body">
+      <span class="pub__title">Advisory Board Member</span> <span class="role__org">· GAIA AG</span>
+    </div>
+  </li>
+  <li class="pub">
+    <span class="pub__year">2025</span>
+    <div class="pub__body">
+      <span class="pub__title">Scientific Advisor</span> <span class="role__org">· Verve Group</span>
+    </div>
+  </li>
+  <li class="pub">
+    <span class="pub__year">2022–2025</span>
+    <div class="pub__body">
+      <span class="pub__title">Scientific Advisor</span> <span class="role__org">· Schwarz Media Platform, Schwarz Group</span>
+    </div>
+  </li>
+</ol>
 
 ## Ventures
 
-### Segment of One GmbH
-<list>
-Co-founder and Chief Product Officer, 08/2020 – 04/2021.<br>
-Acquired by the <me>Schwarz Group</me>.<br>
-Building retail media platforms for retailers and retail solution providers.<br>
-</list>
-
-### SO1 GmbH
-<list>
-Co-founder and Chief AI Officer, 04/2012 – 06/2020.<br>
-Acquired by the <me>Wirecard AG</me>.<br>
-Building retail media platforms for retailers and retail solution providers.<br>
-Clients included global retailers and retail solution providers such as the Rewe Group,
-the Edeka Group, and Catalina Marketing.<br>
-</list>
-
-### brand.cision UG
-<list>
-Co-founder and Chief AI Officer, 04/2010 – 04/2012.<br>
-Acquired by <me>Analyx</me> (no part of Analytic Partners). <br>
-Marketing mix optimization based on discrete choice models. <br>
-Clients included global manufacturers such as Henkel, Lindt, Bahlsen, Hexal, and Friesland
-Campina.
-</list>
+<ol class="pubs roles">
+  <li class="pub">
+    <span class="pub__year">2020–2021</span>
+    <div class="pub__body">
+      <span class="pub__title">Co-founder &amp; Chief Product Officer</span> <span class="role__org">· Segment of One</span>
+      <p class="pub__meta">Acquired by Schwarz Group. Retail media platforms for retailers and retail solution providers</p>
+    </div>
+  </li>
+  <li class="pub">
+    <span class="pub__year">2012–2020</span>
+    <div class="pub__body">
+      <span class="pub__title">Co-founder &amp; Chief AI Officer</span> <span class="role__org">· SO1</span>
+      <p class="pub__meta">Acquired by Wirecard AG. Retail media platforms; clients included Rewe Group, Edeka Group and Catalina Marketing</p>
+    </div>
+  </li>
+  <li class="pub">
+    <span class="pub__year">2010–2012</span>
+    <div class="pub__body">
+      <span class="pub__title">Co-founder &amp; Chief AI Officer</span> <span class="role__org">· brand.cision</span>
+      <p class="pub__meta">Acquired by Analyx, now part of Analytic Partners. Marketing mix optimization for manufacturers such as Henkel, Lindt, Bahlsen, Hexal and FrieslandCampina</p>
+    </div>
+  </li>
+</ol>
