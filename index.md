@@ -1,6 +1,6 @@
 ---
 layout: home
-title: About me
+title: Sebastian Gabel
 ---
 
 <p class="hero__role">Associate Professor of Marketing at the <a href="https://www.rsm.nl/people/sebastian-gabel">Rotterdam School of Management</a><br>EVP AI &amp; Retail Media Strategy at <a href="https://verve.com">Verve Group</a><br>Research Affiliate at the <a href="https://mitsloan.mit.edu">MIT Sloan School of Management</a></p>

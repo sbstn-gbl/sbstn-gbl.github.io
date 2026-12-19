@@ -67,7 +67,7 @@ Schrage R, Kenning P, Guhl D, and <me>Gabel S</me> (2020)<br>
 <i>Proceedings of the 41st International Conference on Information Systems (ICIS)</i>
 </lit></li>
 <li><lit>
-<a href="https://doi.org/10.1177%2F0022243719833631">P2V-MAP: Mapping Market Structure for Large Assortments</a><br>
+<a href="https://doi.org/10.1177%2F0022243719833631">P2V-MAP: Mapping Market Structures for Large Retail Assortments</a><br>
 <me>Gabel S</me>, Guhl D, and Klapper D (2019)<br>
 <i>Journal of Marketing Research</i>&thinsp; 56(4):557–580<br>
 &nbsp;&nbsp;&nbsp; 2017 EMAC Best Paper Based on Doctoral Dissertation Award, finalist<br>

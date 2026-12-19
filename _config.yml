@@ -21,9 +21,18 @@ plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-t
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 title:		           'Sebastian Gabel'
-description:	       ''
+description:	       'Sebastian Gabel is Associate Professor of Marketing at the Rotterdam School of Management and EVP AI & Retail Media Strategy at Verve Group. He studies foundation models, causal inference and causal machine learning in marketing and retail.'
 author:              'Sebastian Gabel'
 
-url: https://www.sebastiangabel.com
+url: https://sebastiangabel.com
 baseurl: ""
 
+
+# Files that should not be published
+exclude: [README.md, LICENSE.md, lagrange-3.0.7.gem, lagrange.gemspec, Gemfile, Gemfile.lock]
+
+# Default image for link previews (LinkedIn, Slack, etc.)
+defaults:
+  - scope: {path: ""}
+    values:
+      image: /assets/img/portrait.jpg

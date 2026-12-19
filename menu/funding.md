@@ -15,8 +15,8 @@ lead: "Awards, prizes and research funding, newest first."
 <list>EMAC 2017, Best Paper Award, finalist, category Paper Based on a Doctoral Dissertation</list>
 <list>2010 Idea2Product, Global entrepreneurship competition, finalist</list>
 <list>2009 Idea2Product, European entrepreneurship competition, 1st place</list>
-<list>Scholarship <i>Unitech International</i> (2007-2008)</list>
-<list>Scholarship <i>Stiftung der Deutschen Wirtschaft</i> (2006-2010)</list>
+<list>Scholarship <i>Unitech International</i> (2007–2008)</list>
+<list>Scholarship <i>Stiftung der Deutschen Wirtschaft</i> (2006–2010)</list>
 
 ## Funding
 

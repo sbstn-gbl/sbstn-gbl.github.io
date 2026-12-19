@@ -27,14 +27,14 @@ selected_research:
   outlet: 'Management Science'
   year: '2022'
   note: 'Frank M. Bass Dissertation Paper Award finalist'
-- title: 'P2V-MAP: Mapping Market Structure for Large Assortments'
+- title: 'P2V-MAP: Mapping Market Structures for Large Retail Assortments'
   link: 'https://doi.org/10.1177/0022243719833631'
   authors: 'Gabel, Guhl and Klapper'
   outlet: 'Journal of Marketing Research'
   year: '2019'
   note: 'EMAC Best Paper Based on Doctoral Dissertation Award finalist'
 
-# Tiles on the home page. image: a file in assets/img/tiles/ (black and white looks best).
+# Tiles on the home page. image: a file in assets/img/tiles/ (square, 900×900).
 # Leave image empty to show a plain dark tile.
 tiles:
 - {label: 'Research', text: 'Publications & working papers', url: '/menu/research.html', image: 'research.jpg'}
