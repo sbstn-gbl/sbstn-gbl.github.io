@@ -8,11 +8,11 @@ layout: default
     {{ content }}
     <div class="hero__actions">
       <a class="btn btn--solid" href="{{ site.data.settings.cv_pdf | relative_url }}" target="_blank" rel="noopener">CV</a>
-      <a class="btn btn--outline" href="{{ site.data.settings.social[0].link }}" target="_blank" rel="noopener">Google Scholar</a>
+      {% for item in site.data.settings.social %}
+      {% assign is_mail = item.link | slice: 0, 7 %}
+      <a class="btn btn--outline" href="{{ item.link }}"{% unless is_mail == 'mailto:' %} target="_blank" rel="noopener"{% endunless %}>{{ item.name }}</a>
+      {% endfor %}
     </div>
-    <nav class="hero__links" aria-label="Profiles">
-      {% for item in site.data.settings.social offset:1 %}<a href="{{ item.link }}">{{ item.name }}</a>{% endfor %}
-    </nav>
   </div>
   <div class="hero__photo">
     <img src="{{ '/assets/img/portrait-bw.jpg' | relative_url }}" width="800" height="855" alt="Portrait of Sebastian Gabel">
