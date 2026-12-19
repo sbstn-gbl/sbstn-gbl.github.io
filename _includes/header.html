@@ -3,6 +3,10 @@
     <a class="brand" href="{{ '/' | relative_url }}">Sebastian Gabel</a>
     <nav class="site-nav" aria-label="Main">
       {% for item in site.data.settings.menu %}
+        {% if item.external %}
+        <a href="{{ site.data.settings.cv_pdf | relative_url }}" target="_blank" rel="noopener">{{ item.name }}</a>
+        {% continue %}
+        {% endif %}
         {% assign href = '/' | append: item.path | append: '/' | append: item.url %}
         <a href="{{ href | relative_url }}"{% if page.url == href %} aria-current="page"{% endif %}>{{ item.name }}</a>
       {% endfor %}

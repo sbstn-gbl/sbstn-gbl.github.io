@@ -6,7 +6,7 @@ menu:
 - {name: 'Honors & Grants', path: 'menu', url: 'funding.html'}
 - {name: 'Teaching', path: 'menu', url: 'teaching.html'}
 - {name: 'Cycling', path: 'menu', url: 'cycling.html'}
-- {name: 'CV', path: 'menu', url: 'cv.html'}
+- {name: 'CV', external: true}
 
 social:
 - {name: 'Google Scholar', link: 'https://scholar.google.com/citations?user=5fqoqisAAAAJ'}
