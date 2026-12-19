@@ -1,9 +1,27 @@
 ---
 layout: page
 title: Industry
-lead: "Ventures I co-founded to bring machine learning into retail marketing."
 ---
 
+## Roles
+
+### Verve Group SE
+<list>
+EVP AI &amp; Retail Media Strategy, 2026 – present.<br>
+Scientific Advisor, 2025.
+</list>
+
+### GAIA AG
+<list>
+Advisory Board Member, 2026 – present.
+</list>
+
+### Schwarz Group
+<list>
+Scientific Advisor, Schwarz Media Platform, 2022 – 2025.
+</list>
+
+## Ventures
 
 ### Segment of One GmbH
 <list>
