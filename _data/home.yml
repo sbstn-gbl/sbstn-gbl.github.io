@@ -1,7 +1,5 @@
 # Content for the home page. Edit here; the layout is in _layouts/home.html.
 
-tagline: 'Quantitative marketing · Machine learning · Retail'
-
 selected_research:
 - title: 'The Market Basket Transformer: A Foundation Model Approach to Retail Analytics'
   link: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335141'
