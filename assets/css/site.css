@@ -117,10 +117,11 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 .page-head .wrap { padding-top: 32px; padding-bottom: 0; }
 .page-head h1 { margin: 0; font-size: clamp(26px, 3vw, 30px); font-weight: 700; }
 .page-lead { margin: 8px 0 0; color: var(--slate); font-size: 16px; max-width: 640px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .page-body { padding-top: 32px; padding-bottom: 48px; max-width: 920px; margin-left: max(0px, calc((100% - var(--wrap)) / 2)); font-size: 16px; }
 .page-body h2 { font-size: 20px; margin: 32px 0 8px; }
 .page-body h3 { font-size: 17px; font-weight: 700; margin: 20px 0 2px; }
-.page-body h3:first-child { margin-top: 0; }
+.page-body h3:first-child, .page-body h2:first-child { margin-top: 0; }
 .page-body p { margin: 0 0 16px; }
 /* Legacy content tags used in the Markdown pages */
 lit, list { display: block; margin: 0; padding: 8px 0; color: var(--text-2); line-height: 1.55; }
