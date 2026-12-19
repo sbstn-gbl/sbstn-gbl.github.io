@@ -132,6 +132,12 @@ me { font-weight: 700; color: var(--ink); }
 .cv-download a { font-weight: 600; }
 .page-body iframe { width: 100%; height: 80vh; border: 0; }
 
+.course { margin: 0 0 24px; }
+.page-body > p + .course { margin-top: 36px; }
+.page-body .course h3 { margin: 0 0 2px; }
+.course__meta { margin: 0 0 4px !important; font-size: 14px; color: var(--slate); }
+.course p:last-child { margin: 0; color: var(--text-2); }
+
 /* Footer */
 .site-footer { background: #fff; }
 .site-footer__inner { padding-top: 0; padding-bottom: 24px; font-size: 14px; }
