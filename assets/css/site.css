@@ -25,8 +25,8 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 
 /* Header */
 .site-header { background: #fff; }
-.site-header__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-top: 28px; padding-bottom: 8px; }
-.brand { font-size: 22px; font-weight: 700; letter-spacing: -0.5px; line-height: 1.1; text-decoration: none; color: var(--ink); }
+.site-header__inner { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 32px; padding-top: 48px; padding-bottom: 8px; }
+.brand { font-size: clamp(26px, 3vw, 30px); font-weight: 700; letter-spacing: -0.75px; line-height: 1.05; text-decoration: none; color: var(--ink); }
 .site-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px; font-weight: 500; }
 .site-nav a { text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
 .site-nav a[aria-current="page"] { border-bottom-color: var(--ink); }
@@ -126,6 +126,8 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 /* Legacy content tags used in the Markdown pages */
 lit, list { display: block; margin: 0; padding: 8px 0; color: var(--text-2); line-height: 1.55; }
 h3 + list, h3 + lit { padding-top: 4px; }
+.page--honors-grants list { padding: 3px 0; }
+.page--honors-grants h2 + list { padding-top: 0; }
 lit a:first-child { font-size: 17px; font-weight: 600; text-decoration: none; color: var(--ink); }
 lit a:first-child:hover { text-decoration: underline; }
 me { font-weight: 700; color: var(--ink); }
@@ -152,6 +154,7 @@ me { font-weight: 700; color: var(--ink); }
 @media (max-width: 640px) {
   .wrap { padding-left: 20px; padding-right: 20px; }
   .hero { padding-top: 28px; padding-bottom: 16px; }
+  .site-header__inner { padding-top: 28px; }
   .hero__row { gap: 24px; margin-top: 20px; }
   .hero__text { gap: 20px; }
   .pub__year { flex-basis: 100%; padding-top: 0; }

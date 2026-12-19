@@ -2,6 +2,6 @@
 layout: default
 ---
 <h1 class="visually-hidden">{{ page.title }}</h1>
-<div class="wrap page-body{% if page.wide %} page-body--wide{% endif %}">
+<div class="wrap page-body page--{{ page.title | slugify }}{% if page.wide %} page-body--wide{% endif %}">
   {{ content }}
 </div>
