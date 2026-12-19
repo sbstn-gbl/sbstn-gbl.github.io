@@ -10,15 +10,14 @@ wide: true
 {% for p in photos %}
   {% assign ratio = p.w | times: 1.0 | divided_by: p.h %}
   {% capture label %}{{ p.caption }}{% if p.elevation %} · {{ p.elevation | divided_by: 1000 }},{{ p.elevation | modulo: 1000 | prepend: '00' | slice: -3, 3 }} m{% endif %}{% endcapture %}
-  <li style="flex-grow: {{ ratio | times: 100 | round }}; flex-basis: {{ ratio | times: 200 | round }}px">
+  <li style="flex-grow: {{ ratio | times: 100 | round }}; flex-basis: {{ ratio | times: 180 | round }}px">
     <a href="{{ '/assets/img/cycling/web/' | append: p.file | relative_url }}" data-caption="{{ label | strip | escape }}">
       <i style="padding-bottom: {{ 100.0 | divided_by: ratio | round: 3 }}%"></i>
       <img src="{{ '/assets/img/cycling/thumb/' | append: p.file | relative_url }}" alt="{{ p.caption | escape }}" loading="lazy">
-      <span class="mosaic__label">{{ p.caption }}{% if p.elevation %} <span class="mosaic__elev">· {{ p.elevation | divided_by: 1000 }},{{ p.elevation | modulo: 1000 | prepend: '00' | slice: -3, 3 }}&nbsp;m</span>{% endif %}</span>
+      <span class="mosaic__label">{{ p.caption }}{% if p.elevation %} <span class="mosaic__elev">{{ p.elevation | divided_by: 1000 }},{{ p.elevation | modulo: 1000 | prepend: '00' | slice: -3, 3 }}&nbsp;m</span>{% endif %}</span>
     </a>
   </li>
 {% endfor %}
-  <li class="mosaic__filler" aria-hidden="true"></li>
 </ul>
 
 <dialog class="lightbox" aria-label="Photo">

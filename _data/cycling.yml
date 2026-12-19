@@ -1,26 +1,25 @@
 # Cycling gallery. Full-size photos: assets/img/cycling/web/, grid thumbnails: assets/img/cycling/thumb/.
 # Reorder, remove or re-caption entries here. elevation is in metres (leave blank to hide).
 photos:
+- {file: 'nivolet.jpg', caption: 'Colle del Nivolet', elevation: 2612, w: 1344, h: 1600}
 - {file: 'galibier.jpg', caption: 'Col du Galibier', elevation: 2645, w: 1600, h: 1199}
 - {file: 'iseran.jpg', caption: 'Col de l''Iseran', elevation: 2764, w: 1600, h: 1175}
-- {file: 'finestre.jpg', caption: 'Colle delle Finestre', elevation: 2178, w: 1600, h: 1169}
-- {file: 'nivolet.jpg', caption: 'Colle del Nivolet', elevation: 2612, w: 1344, h: 1600}
 - {file: 'tre-cime.jpg', caption: 'Tre Cime di Lavaredo', elevation: 2320, w: 1600, h: 1177}
-- {file: 'tre-cime2.jpg', caption: 'Tre Cime di Lavaredo', elevation: 2320, w: 1600, h: 1158}
-- {file: 'sella.jpg', caption: 'Passo Sella', elevation: 2244, w: 1600, h: 1197}
-- {file: 'sella2.jpg', caption: 'Passo Sella', elevation: 2244, w: 1600, h: 985}
+- {file: 'finestre.jpg', caption: 'Colle delle Finestre', elevation: 2178, w: 1600, h: 1169}
+- {file: 'sella.jpg', caption: 'Sella Ronda', elevation: 2244, w: 1600, h: 1197}
 - {file: 'falzarego.jpg', caption: 'Passo Falzarego', elevation: 2105, w: 1600, h: 1174}
 - {file: 'fedaia.jpg', caption: 'Passo Fedaia', elevation: 2057, w: 1600, h: 1108}
+- {file: 'tre-cime2.jpg', caption: 'Tre Cime di Lavaredo', elevation: 2320, w: 1600, h: 1158}
 - {file: 'mortirolo.jpg', caption: 'Passo del Mortirolo', elevation: 1852, w: 1078, h: 1600}
-- {file: 'mortirolo2.jpg', caption: 'Passo del Mortirolo', elevation: 1852, w: 1070, h: 1600}
 - {file: 'naret.jpg', caption: 'Lago del Narèt', elevation: 2310, w: 1600, h: 1391}
 - {file: 'grossglockner.jpg', caption: 'Grossglockner Hochtor', elevation: 2504, w: 1600, h: 1184}
+- {file: 'sella2.jpg', caption: 'Sella Ronda', elevation: 2244, w: 1600, h: 985}
 - {file: 'edelweissspitze.jpg', caption: 'Edelweissspitze', elevation: 2571, w: 1600, h: 1191}
 - {file: 'silvretta.jpg', caption: 'Silvretta-Hochalpenstraße', elevation: 2032, w: 1600, h: 1152}
+- {file: 'mortirolo2.jpg', caption: 'Passo del Mortirolo', elevation: 1852, w: 1070, h: 1600}
 - {file: 'grimsel.jpg', caption: 'Grimselpass', elevation: 2165, w: 1600, h: 1170}
 - {file: 'grosse-scheidegg.jpg', caption: 'Grosse Scheidegg', elevation: 1962, w: 1386, h: 1600}
 - {file: 'petit-st-bernard.jpg', caption: 'Col du Petit-Saint-Bernard', elevation: 2188, w: 1600, h: 1149}
-- {file: 'roselend.jpg', caption: 'Cormet de Roselend', elevation: 1968, w: 1600, h: 1192}
 - {file: 'joly.jpg', caption: 'Col du Joly', elevation: 1989, w: 1600, h: 933}
 - {file: 'plan-du-lac.jpg', caption: 'Plan du Lac', elevation: 2361, w: 1600, h: 1104}
 - {file: 'boucheron.jpg', caption: 'Boucheron', elevation: null, w: 1600, h: 1143}
