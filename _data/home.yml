@@ -16,10 +16,10 @@ selected_research:
   authors: 'Gabel, Guhl, Hitsch and Kook'
   outlet: 'Marketing Science'
   year: 'Forthcoming'
-- title: 'How Retailers Became Ad Platforms'
-  link: 'https://hbr.org/2024/06/how-retailers-became-ad-platforms'
-  authors: 'Gabel, Simester and Timoshenko'
-  outlet: 'Harvard Business Review'
+- title: 'The Effect of an Ad Ban on Retailer Sales: Insights from a Natural Experiment'
+  link: 'https://doi.org/10.1287/mksc.2023.0019'
+  authors: 'Gabel, Molitor and Spann'
+  outlet: 'Marketing Science'
   year: '2024'
 - title: 'Product Choice with Large Assortments: A Scalable Deep-Learning Model'
   link: 'https://doi.org/10.1287/mnsc.2021.3969'
@@ -27,6 +27,12 @@ selected_research:
   outlet: 'Management Science'
   year: '2022'
   note: 'Frank M. Bass Dissertation Paper Award finalist'
+- title: 'P2V-MAP: Mapping Market Structure for Large Assortments'
+  link: 'https://doi.org/10.1177/0022243719833631'
+  authors: 'Gabel, Guhl and Klapper'
+  outlet: 'Journal of Marketing Research'
+  year: '2019'
+  note: 'EMAC Best Paper Based on Doctoral Dissertation Award finalist'
 
 # icon: research | industry | honors | education | cv ; tone: dark | slate | light
 tiles:
