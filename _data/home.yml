@@ -34,10 +34,11 @@ selected_research:
   year: '2019'
   note: 'EMAC Best Paper Based on Doctoral Dissertation Award finalist'
 
-# icon: research | industry | honors | education | cv ; tone: dark | slate | light
+# Tiles on the home page. image: a file in assets/img/tiles/ (black and white looks best).
+# Leave image empty to show a plain dark tile.
 tiles:
-- {label: 'Research', text: 'Publications, working papers, code', url: '/menu/research.html', icon: 'research', tone: 'dark'}
-- {label: 'Industry', text: 'Three ventures founded, three exits', url: '/menu/industry.html', icon: 'industry', tone: 'slate'}
-- {label: 'Honors & Grants', text: 'Awards, NWO VENI and other funding', url: '/menu/funding.html', icon: 'honors', tone: 'light'}
-- {label: 'Education & Teaching', text: 'Degrees and courses taught', url: '/menu/education.html', icon: 'education', tone: 'dark'}
-- {label: 'CV', text: 'Full CV as PDF', url: '/menu/cv.html', icon: 'cv', tone: 'slate'}
+- {label: 'Research', text: 'Publications, working papers, code', url: '/menu/research.html', image: 'research.jpg'}
+- {label: 'Industry', text: 'Three ventures founded, three exits', url: '/menu/industry.html', image: 'industry.jpg'}
+- {label: 'Honors & Grants', text: 'Awards, NWO VENI and other funding', url: '/menu/funding.html', image: 'honors.jpg'}
+- {label: 'Teaching', text: 'Courses at RSM', url: '/menu/teaching.html', image: 'teaching.jpg'}
+- {label: 'Cycling', text: 'Riding in the Alps', url: '/menu/cycling.html', image: ''}

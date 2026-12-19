@@ -1,0 +1,4 @@
+# Cycling gallery. Put photos in assets/img/cycling/ and list them here, e.g.
+# photos:
+# - {file: 'stelvio.jpg', caption: 'Passo dello Stelvio'}
+photos: []

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Teaching
+lead: "Courses I teach at the Rotterdam School of Management."
 ---
 
 

@@ -4,7 +4,8 @@ menu:
 - {name: 'Research', path: 'menu', url: 'research.html'}
 - {name: 'Industry', path: 'menu', url: 'industry.html'}
 - {name: 'Honors & Grants', path: 'menu', url: 'funding.html'}
-- {name: 'Education', path: 'menu', url: 'education.html'}
+- {name: 'Teaching', path: 'menu', url: 'teaching.html'}
+- {name: 'Cycling', path: 'menu', url: 'cycling.html'}
 - {name: 'CV', path: 'menu', url: 'cv.html'}
 
 social:

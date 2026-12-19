@@ -42,8 +42,8 @@ layout: default
 <section class="wrap sections" aria-label="More about my work">
   <div class="tiles">
     {% for t in home.tiles %}
-    <a class="tile tile--{{ t.tone }}" href="{{ t.url | relative_url }}">
-      {% include icons/{{ t.icon }}.svg %}
+    <a class="tile" href="{{ t.url | relative_url }}">
+      {% if t.image != '' %}<img class="tile__img" src="{{ '/assets/img/tiles/' | append: t.image | relative_url }}" alt="" loading="lazy">{% endif %}
       <span class="tile__text"><span class="tile__label">{{ t.label }}</span><span class="tile__sub">{{ t.text }}</span></span>
     </a>
     {% endfor %}
