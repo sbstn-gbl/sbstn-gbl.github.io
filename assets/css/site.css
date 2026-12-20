@@ -38,6 +38,7 @@ h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
 .hero__text p { margin: 0; }
 .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--slate); }
 .hero__name { margin: 0; font-size: clamp(26px, 3vw, 30px); line-height: 1.05; font-weight: 700; letter-spacing: -0.75px; }
+.hero__role .short { display: none; }
 .hero__role { font-size: 17px; line-height: 1.6; margin-top: -0.3em !important; font-weight: 500; max-width: 640px; }
 .hero__bio { font-size: 16px; line-height: 1.6; color: var(--text-2); max-width: 620px; margin-top: 12px !important; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -178,8 +179,10 @@ me { font-weight: 700; color: var(--ink); }
   .hero__bio { margin-top: 0 !important; }
   .hero__actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .hero__actions .btn { justify-content: center; }
-  /* Tiles: last tile spans the full row */
-  .tiles .tile:last-child { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
+  /* Tiles: Research spans the full row, then 2x2 */
+  .hero__role .long { display: none; }
+  .hero__role .short { display: inline; }
+  .tiles .tile:first-child { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
   /* Numbered lists use less indent */
   .publist { padding-left: 1.8em; }
   .publist > li { padding-left: 0.2em; }
