@@ -4,13 +4,10 @@
 <loc>http://localhost:4000/menu/cv.html</loc>
 </url>
 <url>
-<loc>http://localhost:4000/menu/education.html</loc>
+<loc>http://localhost:4000/menu/cycling.html</loc>
 </url>
 <url>
 <loc>http://localhost:4000/menu/funding.html</loc>
-</url>
-<url>
-<loc>http://localhost:4000/menu/honors.html</loc>
 </url>
 <url>
 <loc>http://localhost:4000/</loc>
@@ -25,7 +22,7 @@
 <loc>http://localhost:4000/menu/teaching.html</loc>
 </url>
 <url>
-<loc>http://localhost:4000/assets/cv/gabel-cv-web-2025-12.pdf</loc>
-<lastmod>2026-01-10T18:28:53+01:00</lastmod>
+<loc>http://localhost:4000/assets/cv/gabel-cv-web-2026-12.pdf</loc>
+<lastmod>2026-12-17T19:40:45+01:00</lastmod>
 </url>
 </urlset>
