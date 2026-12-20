@@ -3,7 +3,7 @@ google-ID: ''
 menu:
 - {name: 'Research', path: 'menu', url: 'research.html'}
 - {name: 'Industry', path: 'menu', url: 'industry.html'}
-- {name: 'Honors & Grants', path: 'menu', url: 'funding.html'}
+- {name: 'Honors', path: 'menu', url: 'funding.html'}
 - {name: 'Teaching', path: 'menu', url: 'teaching.html'}
 - {name: 'Cycling', path: 'menu', url: 'cycling.html'}
 - {name: 'CV', external: true}

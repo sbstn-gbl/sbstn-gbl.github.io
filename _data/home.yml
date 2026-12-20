@@ -39,6 +39,6 @@ selected_research:
 tiles:
 - {label: 'Research', text: 'Publications & working papers', url: '/menu/research.html', image: 'research.jpg'}
 - {label: 'Industry', text: 'Three startups, three exits', url: '/menu/industry.html', image: 'industry.jpg'}
-- {label: 'Honors', text: 'Awards and funding', url: '/menu/funding.html', image: 'honors.jpg'}
+- {label: 'Honors', text: 'Awards & funding', url: '/menu/funding.html', image: 'honors.jpg'}
 - {label: 'Teaching', text: 'Courses at RSM', url: '/menu/teaching.html', image: 'teaching.jpg'}
 - {label: 'Cycling', text: 'Riding in the Alps', url: '/menu/cycling.html', image: 'cycling.jpg'}
